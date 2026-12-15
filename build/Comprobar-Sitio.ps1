@@ -1,4 +1,4 @@
-# =====================================================================
+﻿# =====================================================================
 #  Comprobar-Sitio.ps1 - monta y comprueba el portal de GitHub Pages
 #  (EF-34) sin abrir un navegador. Corre igual en Windows PowerShell 5.1 y
 #  en PowerShell 7 de Linux, donde lo ejecuta .github/workflows/sitio.yml.
