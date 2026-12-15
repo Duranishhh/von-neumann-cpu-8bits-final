@@ -28,7 +28,9 @@ jobs:
 
       - name: Sitio, textos ES/EN y enlaces
         shell: pwsh
-        env:\n          PORTAL_GITHUB_TOKEN: ${{ github.token }}\n        run: ./build/Comprobar-Sitio.ps1 -Montar _site -Red
+        env:
+          PORTAL_GITHUB_TOKEN: ${{ github.token }}
+        run: ./build/Comprobar-Sitio.ps1 -Montar _site -Red
 
       - name: Autoprueba (casos rotos)
         shell: pwsh

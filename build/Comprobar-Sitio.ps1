@@ -323,7 +323,14 @@ function ErroresSitio([string]$raiz, [string]$sitio, [bool]$conRed) {
     $script:externos = $externos
     if ($conRed) {
         if ($PSVersionTable.PSVersion.Major -lt 6) { [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12 }
-        foreach ($url in $externos) {\n            $headers = @{ 'User-Agent' = 'Comprobar-Sitio' }\n            $redirects = 5\n            $uri = [uri]$url\n            if ($uri.Scheme -eq 'https' -and $uri.Host -eq 'api.github.com' -and $env:PORTAL_GITHUB_TOKEN) {\n                $headers.Authorization = 'Bearer ' + $env:PORTAL_GITHUB_TOKEN\n                $redirects = 0\n            }
+        foreach ($url in $externos) {
+            $headers = @{ 'User-Agent' = 'Comprobar-Sitio' }
+            $redirects = 5
+            $uri = [uri]$url
+            if ($uri.Scheme -eq 'https' -and $uri.Host -eq 'api.github.com' -and $env:PORTAL_GITHUB_TOKEN) {
+                $headers.Authorization = 'Bearer ' + $env:PORTAL_GITHUB_TOKEN
+                $redirects = 0
+            }
             $codigo = 0; $aviso = $null
             for ($intento = 1; $intento -le 3 -and $codigo -eq 0; $intento++) {
                 foreach ($metodo in 'Head', 'Get') {
