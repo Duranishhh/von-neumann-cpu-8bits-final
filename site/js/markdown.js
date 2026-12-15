@@ -9,7 +9,7 @@
  */
 const MARKED = 'https://cdn.jsdelivr.net/npm/marked@18.4.0/lib/marked.esm.js';
 const MERMAID = 'https://cdn.jsdelivr.net/npm/mermaid@12.4.1/dist/mermaid.esm.min.mjs';
-const REPO = 'https://github.com/Duranzzz/von-neumann-cpu-8bits-final';
+const REPO = 'https://github.com/Duranishhh/von-neumann-cpu-8bits-final';
 const RAMA = 'develop';
 
 /* Los documentos que se muestran aquí, por idioma. */

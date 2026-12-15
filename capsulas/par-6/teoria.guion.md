@@ -5,8 +5,8 @@
 | Campo | Valor |
 |---|---|
 | Par y entrada | `6` · `teoria` |
-| Tarjeta | EF-45 ([#172](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/172)) |
-| Expositor | Leonardo Durán Cuenca (`Duranzzz`) |
+| Tarjeta | EF-45 ([#172](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/172)) |
+| Expositor | Leonardo Durán Cuenca (`Duranishhh`) |
 | Título en español | Diseño de la ISA: del mnemónico al código máquina |
 | Título en inglés | Designing the ISA: from mnemonic to machine code |
 | Duración objetivo | 4:30 (máximo 5:00 en el corte final) |

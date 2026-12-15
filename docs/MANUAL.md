@@ -5,7 +5,7 @@
 Guía práctica del libro `SimuladorCPU8bits.xlsm`: qué hay en la hoja, dónde
 se escribe el código, qué hace cada control y cómo se lee cada panel. La
 arquitectura (buses, micro-palabra, memoria virtual, cachés, ISA) se explica
-en el [README](../README.md). El [portal del proyecto](https://duranzzz.github.io/von-neumann-cpu-8bits-final/)
+en el [README](../README.md). El [portal del proyecto](https://duranishhh.github.io/von-neumann-cpu-8bits-final/)
 reúne este manual, la descarga, los videos y el módulo cuántico, en español
 e inglés.
 
@@ -32,7 +32,7 @@ e inglés.
 ## 1. Abrir el simulador
 
 1. Descarga **SimuladorCPU8bits.xlsm** con el
-   [enlace directo](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/releases/latest/download/SimuladorCPU8bits.xlsm),
+   [enlace directo](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/releases/latest/download/SimuladorCPU8bits.xlsm),
    que lleva siempre a la última versión. Antes de abrirlo, haz clic derecho
    en el archivo, abre **Propiedades**, marca **Desbloquear** y pulsa
    **Aceptar**.

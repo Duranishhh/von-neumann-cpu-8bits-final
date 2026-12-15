@@ -5,7 +5,7 @@
 | Campo | Valor |
 |---|---|
 | Par y entrada | `3` · `practica` |
-| Tarjeta | EF-42 ([#169](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/169)) |
+| Tarjeta | EF-42 ([#169](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/169)) |
 | Expositor | Belén Mejía Medina (`belenmejia07`) |
 | Título en español | Fallo, acierto y escritura en las cachés |
 | Título en inglés | Miss, hit and write in the caches |

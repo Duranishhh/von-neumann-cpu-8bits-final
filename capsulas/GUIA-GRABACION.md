@@ -20,7 +20,7 @@ Todo se graba en la PC del equipo (HP 250 G10, Windows 11, pantalla de
 el CRUD completo, `[BX]`, la política Reloj, la lámpara FAULT y el panel
 *Cache path*.
 1. Usa el libro de la **v3.0.0** cuando esté publicada, con el
-   [enlace directo](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/releases/latest/download/SimuladorCPU8bits.xlsm).
+   [enlace directo](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/releases/latest/download/SimuladorCPU8bits.xlsm).
    El libro de v2.3.0 no tiene todo lo que muestran los guiones.
 2. Mientras tanto, genera una vista previa desde `develop`, como en la
    [regla de integración del libro](../README.md#regla-de-integración-del-libro):
@@ -122,7 +122,7 @@ práctica retoma lo que dijo la teoría, y la PC se prepara una vez por par.
 | 4 | Par 4 · Práctica | [`par-4/practica.guion.md`](par-4/practica.guion.md) | [`portadas.html#p4-practica`](portadas.html#p4-practica) y la copia del libro | Animar datos marcado (se desmarca y se marca en el video), Velocidad 10/10, vista Disco | El write-back de la página 4 (`080h` = `22` en el swap) y 17 fallos, 10 expulsiones y 1 write-back con FIFO |
 | 5 | Par 7 · Teoría | [`par-7/teoria.guion.md`](par-7/teoria.guion.md) | [`par-7/teoria.diapositivas.html`](par-7/teoria.diapositivas.html) | Diapositivas en la 1, pantalla completa | El recorrido real de EF-36 hasta Done (diapositiva 6) |
 
-### Leonardo Durán Cuenca · `Duranzzz`
+### Leonardo Durán Cuenca · `Duranishhh`
 
 | # | Cápsula | Guion | Qué abrir | Preparado fuera de cámara | Qué tiene que verse al final |
 |---:|---|---|---|---|---|

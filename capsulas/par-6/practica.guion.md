@@ -5,8 +5,8 @@
 | Campo | Valor |
 |---|---|
 | Par y entrada | `6` · `practica` |
-| Tarjeta | EF-45 ([#172](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/172)) |
-| Expositor | Leonardo Durán Cuenca (`Duranzzz`) |
+| Tarjeta | EF-45 ([#172](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/172)) |
+| Expositor | Leonardo Durán Cuenca (`Duranishhh`) |
 | Título en español | El editor CRUD en vivo: crear, editar, ejecutar y borrar |
 | Título en inglés | The CRUD editor live: create, edit, run and delete |
 | Duración objetivo | 4:30 (máximo 5:00 en el corte final) |

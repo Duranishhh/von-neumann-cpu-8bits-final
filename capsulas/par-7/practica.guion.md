@@ -5,8 +5,8 @@
 | Campo | Valor |
 |---|---|
 | Par y entrada | `7` · `practica` |
-| Tarjeta | EF-47 ([#174](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/174)) |
-| Expositor | Leonardo Durán Cuenca (`Duranzzz`) |
+| Tarjeta | EF-47 ([#174](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/174)) |
+| Expositor | Leonardo Durán Cuenca (`Duranishhh`) |
 | Título en español | GitHub Projects y Git en vivo: de la tarjeta al merge |
 | Título en inglés | GitHub Projects and Git live: from card to merge |
 | Duración objetivo | 4:30 (máximo 5:00 en el corte final) |
@@ -24,11 +24,11 @@ merge en `develop`.
 ## Antes de grabar
 
 1. **Navegador.** Iniciar sesión en GitHub (cualquier cuenta del equipo sirve para mirar) y abrir estas pestañas, en orden:
-   1. [Project 9](https://github.com/users/Duranzzz/projects/9), en la vista del tablero;
-   2. [issue #164](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/164), la tarjeta de la galería;
-   3. [PR #184](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/pull/184), de Leonardo;
-   4. [PR #196](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/pull/196), de Luna;
-   5. [PR #185](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/pull/185), de Belén.
+   1. [Project 9](https://github.com/users/Duranishhh/projects/9), en la vista del tablero;
+   2. [issue #164](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/164), la tarjeta de la galería;
+   3. [PR #184](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/pull/184), de Leonardo;
+   4. [PR #196](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/pull/196), de Luna;
+   5. [PR #185](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/pull/185), de Belén.
 2. **Límites WIP.** Comprobar que el tablero muestra el límite en *In Progress* (3) y en *In Review / Testing* (4). Si no aparecen, Codex los configura en el tablero antes de grabar (EF-63, pendientes).
 3. **Terminal.** PowerShell en la carpeta del repositorio, con la fuente a 16 pt o más y la ventana maximizada. Ejecutar antes `git fetch origin`, para tener `origin/develop` al día. Limpiar la pantalla con `cls`.
 4. Abrir la portada [`portadas.html#p7-practica`](../portadas.html#p7-practica) a pantalla completa (**F**).
@@ -37,9 +37,9 @@ merge en `develop`.
 
 | Integrante | Issue | Rama | Commit | PR | Aprobó | Merge en `develop` |
 |---|---|---|---|---|---|---|
-| Leonardo | [#150](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/150) | `feature/Duranzzz/crud-editor` | `8d01fcc` `feat(catalog): complete the CRUD editor of the program catalog` | [#184](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/pull/184) | belenmejia07, 2026-11-30 | `5fbc5f3` |
-| Luna | [#164](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/164) | `feature/Luugallego17/video-gallery` | `572ba14` `feat(portal): build the capsule gallery` | [#196](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/pull/196) | Duranzzz, 2026-12-02 | `9d42ee5` |
-| Belén | [#176](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/176) | `feature/belenmejia07/qiskit-bell-state` | `f228300` `feat(quantum): add the Qiskit Bell-state module with tests and CI` | [#185](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/pull/185) | Duranzzz, 2026-11-30 | `7ccb7ae` |
+| Leonardo | [#150](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/150) | `feature/Duranzzz/crud-editor` | `8d01fcc` `feat(catalog): complete the CRUD editor of the program catalog` | [#184](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/pull/184) | belenmejia07, 2026-11-30 | `5fbc5f3` |
+| Luna | [#164](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/164) | `feature/Luugallego17/video-gallery` | `572ba14` `feat(portal): build the capsule gallery` | [#196](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/pull/196) | Duranzzz, 2026-12-02 | `9d42ee5` |
+| Belén | [#176](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/176) | `feature/belenmejia07/qiskit-bell-state` | `f228300` `feat(quantum): add the Qiskit Bell-state module with tests and CI` | [#185](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/pull/185) | Duranzzz, 2026-11-30 | `7ccb7ae` |
 
 **Lead time de ejemplo:** la issue #164 se creó el 2026-11-30, su *Start
 date* es el 2026-12-02 y se cerró ese mismo día.

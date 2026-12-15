@@ -56,7 +56,7 @@ $EN_CABECERA = 'id="membrete"', 'assets/branding/ucb-horizontal-claro.png', 'Sed
 $EN_PIE = 'assets/branding/ucb-horizontal-oscuro.png', '/blob/develop/LICENSE', 'documentacion.html?doc=aviso'
 $ATRIBUTOS = 'alt', 'title', 'aria-label', 'content', 'href'
 # los enlaces a este repositorio en develop se comprueban contra la copia local, sin red
-$REPO = 'https://github.com/Duranzzz/von-neumann-cpu-8bits-final'
+$REPO = 'https://github.com/Duranishhh/von-neumann-cpu-8bits-final'
 $PARES = 8
 
 $UTF8 = New-Object System.Text.UTF8Encoding($false)

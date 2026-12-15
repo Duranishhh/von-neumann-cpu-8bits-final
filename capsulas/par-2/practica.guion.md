@@ -5,8 +5,8 @@
 | Campo | Valor |
 |---|---|
 | Par y entrada | `2` · `practica` |
-| Tarjeta | EF-41 ([#168](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/168)) |
-| Expositor | Leonardo Durán Cuenca (`Duranzzz`) |
+| Tarjeta | EF-41 ([#168](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/168)) |
+| Expositor | Leonardo Durán Cuenca (`Duranishhh`) |
 | Título en español | Transferencias por bus, pulso a pulso |
 | Título en inglés | Bus transfers, pulse by pulse |
 | Duración objetivo | 4:30 (máximo 5:00 en el corte final) |

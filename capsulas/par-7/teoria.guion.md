@@ -5,7 +5,7 @@
 | Campo | Valor |
 |---|---|
 | Par y entrada | `7` · `teoria` |
-| Tarjeta | EF-46 ([#173](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/173)) |
+| Tarjeta | EF-46 ([#173](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/173)) |
 | Expositor | Luna Saleth Gallego Martínez (`Luugallego17`) |
 | Título en español | Kanban y Gitflow: cómo trabajamos en equipo |
 | Título en inglés | Kanban and Gitflow: how we work as a team |

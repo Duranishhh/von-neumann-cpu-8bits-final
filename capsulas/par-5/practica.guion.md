@@ -5,7 +5,7 @@
 | Campo | Valor |
 |---|---|
 | Par y entrada | `5` · `practica` |
-| Tarjeta | EF-44 ([#171](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/171)) |
+| Tarjeta | EF-44 ([#171](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/171)) |
 | Expositor | Belén Mejía Medina (`belenmejia07`) |
 | Título en español | Del teclado al LCD, carácter a carácter |
 | Título en inglés | From keyboard to LCD, one character at a time |

@@ -5,7 +5,7 @@
 | Campo | Valor |
 |---|---|
 | Par y entrada | `1` · `teoria` |
-| Tarjeta | EF-40 ([#167](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/167)) |
+| Tarjeta | EF-40 ([#167](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/167)) |
 | Expositor | Luna Saleth Gallego Martínez (`Luugallego17`) |
 | Título en español | La máquina de Von Neumann y el ciclo de instrucción |
 | Título en inglés | The Von Neumann machine and the instruction cycle |

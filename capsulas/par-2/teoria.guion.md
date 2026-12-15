@@ -5,8 +5,8 @@
 | Campo | Valor |
 |---|---|
 | Par y entrada | `2` · `teoria` |
-| Tarjeta | EF-41 ([#168](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/168)) |
-| Expositor | Leonardo Durán Cuenca (`Duranzzz`) |
+| Tarjeta | EF-41 ([#168](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/168)) |
+| Expositor | Leonardo Durán Cuenca (`Duranishhh`) |
 | Título en español | Buses, buffers tri-estado y la micro-palabra |
 | Título en inglés | Buses, tri-state buffers and the control word |
 | Duración objetivo | 4:30 (máximo 5:00 en el corte final) |

@@ -5,7 +5,7 @@
 | Campo | Valor |
 |---|---|
 | Par y entrada | `4` · `teoria` |
-| Tarjeta | EF-43 ([#170](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/170)) |
+| Tarjeta | EF-43 ([#170](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/170)) |
 | Expositor | Luna Saleth Gallego Martínez (`Luugallego17`) |
 | Título en español | Memoria virtual: páginas, marcos y reemplazo |
 | Título en inglés | Virtual memory: pages, frames and replacement |

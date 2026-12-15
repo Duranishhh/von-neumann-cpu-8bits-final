@@ -5,7 +5,7 @@
 | Campo | Valor |
 |---|---|
 | Par y entrada | `5` · `teoria` |
-| Tarjeta | EF-44 ([#171](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/171)) |
+| Tarjeta | EF-44 ([#171](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/171)) |
 | Expositor | Belén Mejía Medina (`belenmejia07`) |
 | Título en español | E/S mapeada: cola del teclado, LCD, IN y OUT |
 | Título en inglés | Memory-mapped I/O: keyboard queue, LCD, IN and OUT |
