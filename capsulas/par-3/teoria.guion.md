@@ -5,7 +5,7 @@
 | Campo | Valor |
 |---|---|
 | Par y entrada | `3` · `teoria` |
-| Tarjeta | EF-42 ([#169](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/169)) |
+| Tarjeta | EF-42 ([#169](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/169)) |
 | Expositor | Belén Mejía Medina (`belenmejia07`) |
 | Título en español | Cachés L1I, L1D y L2: por qué la localidad acelera |
 | Título en inglés | L1I, L1D and L2 caches: why locality pays off |

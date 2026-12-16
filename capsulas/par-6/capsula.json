@@ -10,7 +10,7 @@
     "expositor": "Leonardo Durán",
     "titulo": {"es": "Diseño de la ISA: del mnemónico al código máquina", "en": "Designing the ISA: from mnemonic to machine code"},
     "duracion_s": 203,
-    "video": "https://github.com/Duranzzz/von-neumann-cpu-8bits-final/releases/download/capsulas-final-media/par-6-teoria.mp4",
+    "video": "https://github.com/Duranishhh/von-neumann-cpu-8bits-final/releases/download/capsulas-final-media/par-6-teoria.mp4",
     "subtitulos": { "es": "teoria.es.vtt", "en": "teoria.en.vtt" }
   },
   "practica": {
@@ -19,7 +19,7 @@
     "expositor": "Leonardo Durán",
     "titulo": {"es": "El editor CRUD en vivo: crear, editar, ejecutar y borrar", "en": "The CRUD editor live: create, edit, run and delete"},
     "duracion_s": 182,
-    "video": "https://github.com/Duranzzz/von-neumann-cpu-8bits-final/releases/download/capsulas-final-media/par-6-practica.mp4",
+    "video": "https://github.com/Duranishhh/von-neumann-cpu-8bits-final/releases/download/capsulas-final-media/par-6-practica.mp4",
     "subtitulos": { "es": "practica.es.vtt", "en": "practica.en.vtt" }
   }
 }

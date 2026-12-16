@@ -56,7 +56,7 @@ $EN_CABECERA = 'id="membrete"', 'assets/branding/ucb-horizontal-claro.png', 'Sed
 $EN_PIE = 'assets/branding/ucb-horizontal-oscuro.png', '/blob/develop/LICENSE', 'documentacion.html?doc=aviso'
 $ATRIBUTOS = 'alt', 'title', 'aria-label', 'content', 'href'
 # los enlaces a este repositorio en develop se comprueban contra la copia local, sin red
-$REPO = 'https://github.com/Duranzzz/von-neumann-cpu-8bits-final'
+$REPO = 'https://github.com/Duranishhh/von-neumann-cpu-8bits-final'
 $PARES = 8
 
 $UTF8 = New-Object System.Text.UTF8Encoding($false)
@@ -324,11 +324,18 @@ function ErroresSitio([string]$raiz, [string]$sitio, [bool]$conRed) {
     if ($conRed) {
         if ($PSVersionTable.PSVersion.Major -lt 6) { [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12 }
         foreach ($url in $externos) {
+            $headers = @{ 'User-Agent' = 'Comprobar-Sitio' }
+            $redirects = 5
+            $uri = [uri]$url
+            if ($uri.Scheme -eq 'https' -and $uri.Host -eq 'api.github.com' -and $env:PORTAL_GITHUB_TOKEN) {
+                $headers.Authorization = 'Bearer ' + $env:PORTAL_GITHUB_TOKEN
+                $redirects = 0
+            }
             $codigo = 0; $aviso = $null
             for ($intento = 1; $intento -le 3 -and $codigo -eq 0; $intento++) {
                 foreach ($metodo in 'Head', 'Get') {
                     try {
-                        $r = Invoke-WebRequest -Uri $url -Method $metodo -UseBasicParsing -MaximumRedirection 5 -TimeoutSec 30 -Headers @{ 'User-Agent' = 'Comprobar-Sitio' }
+                        $r = Invoke-WebRequest -Uri $url -Method $metodo -UseBasicParsing -MaximumRedirection $redirects -TimeoutSec 30 -Headers $headers
                         $codigo = [int]$r.StatusCode; break
                     } catch {
                         $resp = $_.Exception.Response

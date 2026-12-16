@@ -8,7 +8,7 @@
 (function () {
   'use strict';
 
-  var REPO_API = 'https://api.github.com/repos/Duranzzz/von-neumann-cpu-8bits-final';
+  var REPO_API = 'https://api.github.com/repos/Duranishhh/von-neumann-cpu-8bits-final';
 
   function t(clave, valores) { return window.portal.t(clave, valores); }
 

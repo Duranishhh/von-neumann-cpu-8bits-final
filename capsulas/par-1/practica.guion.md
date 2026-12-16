@@ -5,7 +5,7 @@
 | Campo | Valor |
 |---|---|
 | Par y entrada | `1` · `practica` |
-| Tarjeta | EF-40 ([#167](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/167)) |
+| Tarjeta | EF-40 ([#167](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/167)) |
 | Expositor | Luna Saleth Gallego Martínez (`Luugallego17`) |
 | Título en español | Una suma paso a paso: PC, IR, ALU y registros |
 | Título en inglés | One addition step by step: PC, IR, ALU and registers |

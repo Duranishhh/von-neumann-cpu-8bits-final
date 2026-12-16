@@ -25,12 +25,12 @@ se entregó como v2.2.0. La v2.3.0 cerró sus pendientes antes del Final.
 
 | | |
 |---|---|
-| **Portal** | [duranzzz.github.io/von-neumann-cpu-8bits-final](https://duranzzz.github.io/von-neumann-cpu-8bits-final/), en español e inglés |
-| **Descarga directa** | [`SimuladorCPU8bits.xlsm`](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/releases/latest/download/SimuladorCPU8bits.xlsm), de la última versión (ver [Descargar y abrir](#2-descargar-y-abrir)) |
+| **Portal** | [duranishhh.github.io/von-neumann-cpu-8bits-final](https://duranishhh.github.io/von-neumann-cpu-8bits-final/), en español e inglés |
+| **Descarga directa** | [`SimuladorCPU8bits.xlsm`](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/releases/latest/download/SimuladorCPU8bits.xlsm), de la última versión (ver [Descargar y abrir](#2-descargar-y-abrir)) |
 | **Manual de uso** | [`docs/MANUAL.md`](docs/MANUAL.md) |
-| **Tablero Kanban** | [Project 9 en GitHub Projects](https://github.com/users/Duranzzz/projects/9) |
+| **Tablero Kanban** | [Project 9 en GitHub Projects](https://github.com/users/Duranishhh/projects/9) |
 | **Módulo cuántico** | [`cuantica/`](cuantica/README.md): el estado de Bell con Qiskit, con su [teoría](docs/cuantica/TEORIA.md) y su [hardware](docs/cuantica/HARDWARE.md) |
-| **Diapositivas de la defensa** | [Abrir en el portal](https://duranzzz.github.io/von-neumann-cpu-8bits-final/docs/Defensa-Final.html), en español e inglés. [`docs/Defensa-Final.html`](docs/Defensa-Final.html) también se abre sin conexión desde una copia del repositorio |
+| **Diapositivas de la defensa** | [Abrir en el portal](https://duranishhh.github.io/von-neumann-cpu-8bits-final/docs/Defensa-Final.html), en español e inglés. [`docs/Defensa-Final.html`](docs/Defensa-Final.html) también se abre sin conexión desde una copia del repositorio |
 | **Licencia** | [MIT](LICENSE) para el código y la documentación; las marcas, el logo y las fotos, en [`NOTICE.md`](NOTICE.md) |
 | **Equipo** | «En mi compu sí le daba» |
 
@@ -70,11 +70,11 @@ Identidad institucional UCB: variante oficial del 60 aniversario sobre claro y l
 
 | Integrante | GitHub | Responsabilidades (tareas asignadas en el tablero) |
 |---|---|---|
-| Leonardo Durán | [@Duranzzz](https://github.com/Duranzzz) | Ramas y reglas del repositorio, integración y versiones del libro; diseño y recodificación de la ISA de cuatro registros; registros CX y DX; interfaz de acceso a memoria y direcciones de 9 bits; bus externo, buffers tri-estado, micro-palabra y reglas de los buses; batería de pruebas, defensa y publicación final |
+| Leonardo Durán | [@Duranishhh](https://github.com/Duranishhh) | Ramas y reglas del repositorio, integración y versiones del libro; diseño y recodificación de la ISA de cuatro registros; registros CX y DX; interfaz de acceso a memoria y direcciones de 9 bits; bus externo, buffers tri-estado, micro-palabra y reglas de los buses; batería de pruebas, defensa y publicación final |
 | Luna Gallego | [@Luugallego17](https://github.com/Luugallego17) | Paleta e identidad; formato de direcciones virtuales y mapa de memoria; mapa del sistema en la hoja; swap, marcos, tabla de marcos, MMU, fallos de página con FIFO/LRU y cargador virtual; RESET con write-back; programa 3; botones de formato y pulido de la matriz; legibilidad de las vistas; este README |
 | Belén Mejía | [@belenmejia07](https://github.com/belenmejia07) | Diseño e implementación de las cachés L1I, L1D y L2 y sus paneles; teclado, LCD e instrucciones IN/OUT; catálogo de programas, programas 1 y 2 y consola del sistema; hoja Log y hoja Teoria; limpieza de nombres VBA y orden de las pruebas; manual de uso y documento del proyecto |
 
-**En el Examen Final** (tarjetas del [Project 9](https://github.com/users/Duranzzz/projects/9)):
+**En el Examen Final** (tarjetas del [Project 9](https://github.com/users/Duranishhh/projects/9)):
 
 | Integrante | Tarjetas de las que es responsable |
 |---|---|
@@ -91,9 +91,9 @@ su revisión ([Gestión del proyecto](#14-gestión-del-proyecto)).
 ## 2. Descargar y abrir
 
 1. Descarga **`SimuladorCPU8bits.xlsm`** con el
-   [enlace directo](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/releases/latest/download/SimuladorCPU8bits.xlsm),
+   [enlace directo](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/releases/latest/download/SimuladorCPU8bits.xlsm),
    que siempre lleva al libro de la última versión. Las anteriores, con sus
-   notas, están en [Releases](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/releases).
+   notas, están en [Releases](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/releases).
 2. **Desbloquéalo antes de abrirlo.** Haz clic derecho en el archivo descargado
    del enlace anterior, abre **Propiedades**, marca **Desbloquear** y pulsa
    **Aceptar**.
@@ -2213,7 +2213,7 @@ desde `vba/` y `build/`, y Git no puede combinar dos versiones distintas.
    ```
 
 3. **Solo el integrador regenera el libro del repositorio**, Leonardo
-   ([@Duranzzz](https://github.com/Duranzzz)), al preparar cada versión:
+   ([@Duranishhh](https://github.com/Duranishhh)), al preparar cada versión:
    abre `release/<versión>` desde `develop`, genera el libro y lo verifica.
    El libro entra en el commit solo si `Verificar.ps1` termina sin fallos, y
    la rama `release` se integra en `main` y vuelve a `develop` mediante PR.
@@ -2287,7 +2287,7 @@ vba/
 ## 14. Gestión del proyecto
 
 **Kanban.** Las tareas del Final están en el
-[Project 9](https://github.com/users/Duranzzz/projects/9) de GitHub Projects,
+[Project 9](https://github.com/users/Duranishhh/projects/9) de GitHub Projects,
 público, con las columnas *Backlog*, *To Do*, *In Progress*,
 *In Review / Testing* y *Done*. Cada tarea es un issue con descripción,
 objetivo, criterios de aceptación, pruebas, responsable, prioridad,

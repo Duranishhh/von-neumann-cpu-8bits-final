@@ -5,7 +5,7 @@
 | Campo | Valor |
 |---|---|
 | Par y entrada | `8` · `teoria` |
-| Tarjeta | EF-48 ([#175](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/175)) |
+| Tarjeta | EF-48 ([#175](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/175)) |
 | Expositor | Belén Mejía Medina (`belenmejia07`) |
 | Título en español | Qubits, entrelazamiento y el hardware que los sostiene |
 | Título en inglés | Qubits, entanglement and the hardware behind them |

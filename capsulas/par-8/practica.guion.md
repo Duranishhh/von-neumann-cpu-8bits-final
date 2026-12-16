@@ -5,7 +5,7 @@
 | Campo | Valor |
 |---|---|
 | Par y entrada | `8` · `practica` |
-| Tarjeta | EF-48 ([#175](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/issues/175)) |
+| Tarjeta | EF-48 ([#175](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/issues/175)) |
 | Expositor | Belén Mejía Medina (`belenmejia07`) |
 | Título en español | El estado de Bell en Qiskit: circuito e histograma |
 | Título en inglés | The Bell state in Qiskit: circuit and histogram |

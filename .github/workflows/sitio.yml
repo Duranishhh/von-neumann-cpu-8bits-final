@@ -3,7 +3,7 @@
 # assets/branding/) y lo comprueba: enlaces, recursos, textos ES/EN y
 # enlaces externos. La autoprueba confirma que el comprobador rechaza los
 # casos rotos. Solo un push a develop (D-3) publica el sitio en
-# https://duranzzz.github.io/von-neumann-cpu-8bits-final/.
+# https://duranishhh.github.io/von-neumann-cpu-8bits-final/.
 name: Portal (GitHub Pages)
 
 on:
@@ -28,6 +28,8 @@ jobs:
 
       - name: Sitio, textos ES/EN y enlaces
         shell: pwsh
+        env:
+          PORTAL_GITHUB_TOKEN: ${{ github.token }}
         run: ./build/Comprobar-Sitio.ps1 -Montar _site -Red
 
       - name: Autoprueba (casos rotos)

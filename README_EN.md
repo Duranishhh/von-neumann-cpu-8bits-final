@@ -24,12 +24,12 @@ Release v2.3.0 closed its pending items before the Final.
 
 | | |
 |---|---|
-| **Portal** | [duranzzz.github.io/von-neumann-cpu-8bits-final](https://duranzzz.github.io/von-neumann-cpu-8bits-final/), in Spanish and English |
-| **Direct download** | [`SimuladorCPU8bits.xlsm`](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/releases/latest/download/SimuladorCPU8bits.xlsm), from the latest release (see [Download and open](#2-download-and-open)) |
+| **Portal** | [duranishhh.github.io/von-neumann-cpu-8bits-final](https://duranishhh.github.io/von-neumann-cpu-8bits-final/), in Spanish and English |
+| **Direct download** | [`SimuladorCPU8bits.xlsm`](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/releases/latest/download/SimuladorCPU8bits.xlsm), from the latest release (see [Download and open](#2-download-and-open)) |
 | **User manual** | [`docs/MANUAL_EN.md`](docs/MANUAL_EN.md) |
-| **Kanban board** | [Project 9 on GitHub Projects](https://github.com/users/Duranzzz/projects/9) |
+| **Kanban board** | [Project 9 on GitHub Projects](https://github.com/users/Duranishhh/projects/9) |
 | **Quantum module** | [`cuantica/`](cuantica/README_EN.md): the Bell state with Qiskit, with its [theory](docs/cuantica/TEORIA_EN.md) and [hardware](docs/cuantica/HARDWARE_EN.md) |
-| **Defense slides** | [Open on the portal](https://duranzzz.github.io/von-neumann-cpu-8bits-final/docs/Defensa-Final.html?lang=en), in Spanish and English. [`docs/Defensa-Final.html`](docs/Defensa-Final.html) also opens offline from a copy of the repository |
+| **Defense slides** | [Open on the portal](https://duranishhh.github.io/von-neumann-cpu-8bits-final/docs/Defensa-Final.html?lang=en), in Spanish and English. [`docs/Defensa-Final.html`](docs/Defensa-Final.html) also opens offline from a copy of the repository |
 | **License** | [MIT](LICENSE) for the code and documentation; the marks, logo and photos, in [`NOTICE.md`](NOTICE.md) |
 | **Team** | «En mi compu sí le daba» |
 
@@ -74,11 +74,11 @@ Official UCB identity: the 60th-anniversary variant on light backgrounds and the
 
 | Member | GitHub | Responsibilities (tasks assigned on the board) |
 |---|---|---|
-| Leonardo Durán | [@Duranzzz](https://github.com/Duranzzz) | Repository branches and rules, integration and workbook releases; design and re-encoding of the four-register ISA; CX and DX registers; memory access interface and 9-bit addresses; external bus, tri-state buffers, control word and bus rules; test suite, defense and final release |
+| Leonardo Durán | [@Duranishhh](https://github.com/Duranishhh) | Repository branches and rules, integration and workbook releases; design and re-encoding of the four-register ISA; CX and DX registers; memory access interface and 9-bit addresses; external bus, tri-state buffers, control word and bus rules; test suite, defense and final release |
 | Luna Gallego | [@Luugallego17](https://github.com/Luugallego17) | Palette and identity; virtual address format and memory map; system map on the sheet; swap, frames, frame table, MMU, FIFO/LRU page faults and the virtual loader; RESET with write-back; program 3; matrix format buttons and polish; readability of the views; this README |
 | Belén Mejía | [@belenmejia07](https://github.com/belenmejia07) | Design and implementation of the L1I, L1D and L2 caches and their panels; keyboard, LCD and the IN/OUT instructions; program catalog, programs 1 and 2 and the system console; Log and Teoria sheets; VBA name cleanup and test ordering; user manual and project document |
 
-**In the Final Exam** (cards on [Project 9](https://github.com/users/Duranzzz/projects/9)):
+**In the Final Exam** (cards on [Project 9](https://github.com/users/Duranishhh/projects/9)):
 
 | Member | Cards they own |
 |---|---|
@@ -95,9 +95,9 @@ each pull request is assigned to another team member for review
 ## 2. Download and open
 
 1. Download **`SimuladorCPU8bits.xlsm`** from the
-   [direct link](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/releases/latest/download/SimuladorCPU8bits.xlsm),
+   [direct link](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/releases/latest/download/SimuladorCPU8bits.xlsm),
    which always points to the workbook of the latest release. Earlier ones,
-   with their notes, are in [Releases](https://github.com/Duranzzz/von-neumann-cpu-8bits-final/releases).
+   with their notes, are in [Releases](https://github.com/Duranishhh/von-neumann-cpu-8bits-final/releases).
 2. **Unblock it before opening it.** Right-click the file downloaded from
    the link above, open **Properties**, tick **Unblock** and click **OK**.
 
@@ -2213,7 +2213,7 @@ of each batch or release.
    ```
 
 3. **Only the integrator regenerates the repository's workbook**, Leonardo
-   ([@Duranzzz](https://github.com/Duranzzz)), when preparing each release:
+   ([@Duranishhh](https://github.com/Duranishhh)), when preparing each release:
    he opens `release/<version>` from `develop`, generates the workbook and
    verifies it. The workbook is committed only if `Verificar.ps1` finishes
    without failures, and the `release` branch is merged into `main` and back
@@ -2288,7 +2288,7 @@ vba/
 ## 14. Project management
 
 **Kanban.** The Final tasks live on the public
-[Project 9](https://github.com/users/Duranzzz/projects/9) in GitHub Projects,
+[Project 9](https://github.com/users/Duranishhh/projects/9) in GitHub Projects,
 with the columns *Backlog*, *To Do*, *In Progress*,
 *In Review / Testing* and *Done*. Each task is an issue with a description,
 objective, acceptance criteria, tests, owner, priority, estimate and
