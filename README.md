@@ -2374,7 +2374,7 @@ gitGraph
 
 ## 16. Identidad del equipo
 
-**«En mi compu sí le daba»**: Leonardo (`Duranzzz`), Luna (`Luugallego17`)
+**«En mi compu sí le daba»**: Leonardo (`Duranishhh`), Luna (`Luugallego17`)
 y Belén (`belenmejia07`).
 
 - **Nombre:** se escribe siempre así, con tilde en «sí»; dentro de una frase
